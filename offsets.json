@@ -1,103 +1,30 @@
 {
-  "animgraph": {
-    "body_component_field": "C_BaseEntity.m_CBodyComponent",
-    "animation_controller_field": "CBodyComponentBaseAnimGraph.m_animationController",
-    "graph_instance_field": "CBaseAnimGraphController.m_pGraphInstanceAG2",
-    "parameter_ids_field": "CNmGraphDefinition.m_controlParameterIDs",
-    "symbol_module": "tier0.dll",
-    "symbol_export": "_FindGlobalSymbol",
-    "graph_instance_adjustment": 8,
-    "graph_definition_holder_offset": 0,
-    "graph_parameters_offset": 16,
-    "definition_pointer_offset": 0,
-    "parameter_id_count_offset": 0,
-    "parameter_id_names_offset": 8,
-    "parameter_value_offset": 24,
-    "value_type_slot": 2
-  },
   "animation_breaker": {
-    "hook_module": "client.dll",
-    "hook_pattern": "48 89 5C 24 18 56 57 41 56 48 83 EC 60 48 8D 05 ? ? ? ? 48 C7 44 24 28 ? ? ? ? 48 89 44 24 20 4C 8D 44 24 40 0F 10 44 24 20 48 8D 05 ? ? ? ? 48 8B F2",
-    "stolen_bytes": 13
+    "hook_pattern": "48 89 5C 24 18 56 57 41 56 48 83 EC 60 48 8D 05 ? ? ? ? 48 C7 44 24 28 ? ? ? ? 48 89 44 24 20 4C 8D 44 24 40 0F 10 44 24 20 48 8D 05 ? ? ? ? 48 8B F2"
   },
   "companion": {
-    "module": "client.dll",
     "spawn_pattern": "48 89 5C 24 08 48 89 6C 24 10 48 89 74 24 18 48 89 7C 24 20 41 56 48 83 EC 50 49 8B F8 44 8B F2 33 DB 4C 8D 44 24 40 48 8B D7 48 89 5C 24 40 41 8B E9 48 8B F1 E8",
     "registry_pattern": "E8 ? ? ? ? 44 8B CF 48 89 05 ? ? ? ? 44 8B C6 88 5C 24 20 48 8B D5 48 8B C8",
     "despawn_pattern": "48 83 EC 28 48 85 C9 0F 84 ? ? ? ? 48 8B 51 10 8B 42 30 0F BA E0 0B 73 07 C1 E8 06 24 01 EB 26",
     "model_pattern": "40 53 48 83 EC 20 48 8B D9 4C 8B C2 48 8B 0D ? ? ? ? 48 8D 54 24 40 48 8B 01 FF 50 60 48 8B 54 24 40 48 8B CB E8",
     "coat_pattern": "48 8B C8 E8 ? ? ? ? 48 8B CE 8B D8 E8 ? ? ? ? 48 85 C0 74 ? 44 8B C3 48 8D 54 24 ? 48 8B C8 E8 ? ? ? ? 8B 5C 24 ? 48 8B 4E ? 48 85 C9 74 ? 48 8B 49 08 48 8B 01 FF 50 70 48 85 C0 74 ? 8B D3 48 8B C8 E8",
-    "scale_pattern": "F3 0F 10 91 C4 00 00 00 0F 2E D1 7A 18 75 12 F3 0F 10 81 ? ? ? ? 0F 2E C1 7A 02 74 1F",
-    "registry_displacement_offset": 11,
-    "registry_instruction_end": 15,
-    "model_displacement_offset": 14,
-    "model_instruction_end": 18,
-    "coat_token_displacement_offset": 35,
-    "coat_token_instruction_end": 39,
-    "body_operand_offset": 46,
-    "skeleton_slot_operand_offset": 61,
-    "apply_coat_displacement_offset": 73,
-    "apply_coat_instruction_end": 77,
-    "body_node_offset": 8,
-    "entity_identity_offset": 16,
-    "identity_handle_offset": 16,
-    "entity_index_mask": 32767,
-    "invalid_entity_handle": 4294967295,
-    "identity_staging_mask": 4
+    "scale_pattern": "F3 0F 10 91 C4 00 00 00 0F 2E D1 7A 18 75 12 F3 0F 10 81 ? ? ? ? 0F 2E C1 7A 02 74 1F"
   },
   "name_changer": {
-    "sender_module": "engine2.dll",
     "sender_pattern": "48 8D 05 ? ? ? ? 48 89 44 24 30 48 8D 05 ? ? ? ? 48 89 44 24 60 F2 0F 11 44 24 38 89 6C 24 40 C6 44 24 44 FF 48 C7 44 24 48 FF FF FF FF C7 44 24 50 00 00 80 BF 48 C7 44 24 58 FF FF FF FF 48 89 6C 24 68 89 6C 24 74 48 89 6C 24 78 E8 ? ? ? ? 49 8B 0E 48 8D 54 24 30 41 B0 FF 48 8B 01 FF 90 ? ? ? ? 48 8D 4C 24 30 E8 ? ? ? ?",
-    "radar_module": "client.dll",
-    "radar_pattern": "48 89 5C 24 08 55 56 57 41 54 41 55 41 56 41 57 48 8B EC 48 83 EC 70 48 8B 02 48 8B F1 48 8B CA 4C 8B FA FF 50 08 0F B7 1D ? ? ? ? 41 B9 FF FF 00 00 4C 8B 35 ? ? ? ? 45 33 E4",
-    "message_vtable_displacement_offset": 3,
-    "message_vtable_instruction_end": 7,
-    "values_vtable_displacement_offset": 15,
-    "values_vtable_instruction_end": 19,
-    "add_value_displacement_offset": 80,
-    "add_value_instruction_end": 84,
-    "send_slot_operand_offset": 100,
-    "destroy_displacement_offset": 110,
-    "destroy_instruction_end": 114,
-    "message_size": 80,
-    "message_vtable_offset": 0,
-    "message_flags_offset": 20,
-    "message_tick_offset": 24,
-    "message_time_offset": 32,
-    "message_sequence_offset": 40,
-    "message_values_offset": 48,
-    "event_name_slot": 1,
-    "event_int_slot": 7,
-    "userid_hash": 1048281163,
-    "radar_players_offset": 992,
-    "radar_player_stride": 384,
-    "radar_active_offset": 380,
-    "radar_userid_offset": 340,
-    "radar_player_count": 64,
-    "player_name_field": "CBasePlayerController.m_iszPlayerName",
-    "player_name_size": 128
+    "radar_pattern": "48 89 5C 24 08 55 56 57 41 54 41 55 41 56 41 57 48 8B EC 48 83 EC 70 48 8B 02 48 8B F1 48 8B CA 4C 8B FA FF 50 08 0F B7 1D ? ? ? ? 41 B9 FF FF 00 00 4C 8B 35 ? ? ? ? 45 33 E4"
   },
   "crosshair": {
-    "engine_module": "engine2.dll",
-    "keyvalues_module": "tier0.dll",
-    "client_module": "client.dll",
-    "engine_interface": "Source2EngineToClient001",
-    "find_key_export": "?FindKey@KeyValues@@QEBAPEBV1@PEBD@Z",
-    "set_string_export": "?SetString@KeyValues@@QEAAXPEBD0@Z",
-    "command_slot": 119,
     "command_prologue": "48 89 74 24 10 48 89 7C 24 20 55 48 8B EC 48 81 EC 80 00 00 00",
     "send_pattern": "40 53 48 83 EC 20 33 DB 48 8D 4C 24 40 48 89 5C 24 40 E8 ? ? ? ? B9 1C 00 00 00 FF 15 ? ? ? ? 48 85 C0 74 ? 45 33 C9 48 8D 15"
   },
-  "skybox": {
-    "engine_module": "engine2.dll",
-    "service_interface": "EngineServiceMgr001",
-    "service_slot": 21,
-    "service_base_adjustment": 24,
-    "swap_chain_offset": 368
-  },
   "voice_changer": {
-    "capture_module": "soundsystem.dll",
-    "capture_pattern": "40 53 56 57 41 54 41 56 48 81 EC A0 00 00 00 48 8B 01 4C 8B F2 41 8B F9 48 8B F1 4D 63 E0 FF 50 28",
-    "stolen_bytes": 15
+    "capture_pattern": "40 53 56 57 41 54 41 56 48 81 EC A0 00 00 00 48 8B 01 4C 8B F2 41 8B F9 48 8B F1 4D 63 E0 FF 50 28"
+  },
+  "motion_blur": {
+    "device_pattern": "48 8B 05 ? ? ? ? 4C 8D 45 E0 4D 8B CC 48 8D 55 C0 48 8B 88 80 0F 00 00",
+    "swapchain_member_pattern": "48 8B 8F 70 01 00 00 48 8B 01",
+    "submit_pattern": "48 8B 4E 18 44 8B C7 41 8B D7 48 8B 01 FF 50 40 80 7C 24 44 00",
+    "submit_stale_pattern": "48 8B 4E 18 44 8B C7 FF 25 ? ? ? ? FF 50 40 80 7C 24 44 00"
   }
 }
